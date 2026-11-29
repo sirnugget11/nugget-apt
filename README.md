@@ -18,5 +18,5 @@ use `nugget migrate` as the account that owns the Nugget service. It moves the
 service to the packaged code using the existing service options. Use
 `nugget reset-account` only if you need to create or change your credentials.
 
-Update with `sudo apt update && sudo apt install --only-upgrade nugget`, then
-run `systemctl --user restart nugget-web.service`.
+Update with `sudo apt update && sudo apt install --only-upgrade nugget`. The package
+restarts the web panel automatically if it is running from the APT installation.
