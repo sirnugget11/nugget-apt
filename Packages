@@ -1,15 +1,15 @@
 Package: nugget
-Version: 0.4.14-1
+Version: 0.4.15-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, systemd
-Recommends: python3-discord
-Installed-Size: 539
+Recommends: python3-discord, sudo
+Installed-Size: 555
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.14-1_all.deb
-Size: 145054
-SHA256: 13d82d82df49e5ce9e9062345e973644c83dbb89607f7a866334e37df39b6e5e
+Filename: ./pool/nugget_0.4.15-1_all.deb
+Size: 149550
+SHA256: bfb03b573b08dc14d1ed5c8f73e52dfd453a10e4f474654c535b55fe130d2902
 
