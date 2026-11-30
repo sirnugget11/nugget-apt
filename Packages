@@ -1,18 +1,19 @@
 Package: nugget
-Version: 0.4.16-1
+Version: 0.4.17-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, sudo
-Installed-Size: 563
+Installed-Size: 573
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.16-1_all.deb
-Size: 151642
-SHA256: 859ccd2bf031665604b0b72a9e30dacc499859e6775526730da7ff3b9afee3c8
+Filename: ./pool/nugget_0.4.17-1_all.deb
+Size: 154210
+SHA256: 41aa0ccb776e0cf80ad189e169974ddbb15dff88184c3864077f6260bff104d8
 X-Nugget-Changes:
- Check for Nugget updates without installing them.
- See the installed and latest version and read release notes before confirming.
+ Discord channel lists load automatically and display the saved channel by name.
+ Shift-click to select a date range. Past dates cannot be added.
+ Discord date votes show a calendar with clickable day buttons instead of a dropdown.
 
