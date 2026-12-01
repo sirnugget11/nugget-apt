@@ -1,5 +1,5 @@
 Package: nugget
-Version: 0.4.25-1
+Version: 0.4.26-1
 Architecture: all
 Section: games
 Priority: optional
@@ -9,9 +9,9 @@ Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
 Installed-Size: 674
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.25-1_all.deb
-Size: 180508
-SHA256: 53bae6b3b69a5b5d1e5c1f2977c913a7e99c653f888a414042538121c5c4ecc6
+Filename: ./pool/nugget_0.4.26-1_all.deb
+Size: 180678
+SHA256: bf0cae2a4fb4aa3e3d33a7a6008724e0eba734b023aa07637772e01226375039
 X-Nugget-Changes:
- Recover the live Java and Floodgate player list after upgrading the panel without restarting Minecraft.
+ Hide the Floodgate dot prefix in online player lists without changing player identities.
 
