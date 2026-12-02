@@ -1,17 +1,18 @@
 Package: nugget
-Version: 0.4.28-1
+Version: 0.4.29-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 691
+Installed-Size: 705
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.28-1_all.deb
-Size: 185024
-SHA256: 5a1a0b527a0a17373b02e9efd0ddc5c30d2d44c0a5edb39b3fbb80c8c92bb5b1
+Filename: ./pool/nugget_0.4.29-1_all.deb
+Size: 188006
+SHA256: aeee508cb69ac4f65b0cab8e5837487be9ff4f780de4b2583a96d882c4073584
 X-Nugget-Changes:
- Add an optional typed Other button to Discord polls; only totals are shared publicly.
+ Create single-vote or multiple-choice Discord polls and try them in the interactive dashboard preview.
+ Add poll options individually and see revealed voters beside each choice.
 
