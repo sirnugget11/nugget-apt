@@ -1,18 +1,18 @@
 Package: nugget
-Version: 0.4.30-1
+Version: 0.4.31-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 719
+Installed-Size: 733
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.30-1_all.deb
-Size: 191098
-SHA256: fb57ecd53d7bfadbe03579244822d4011af7f5de65284f445a04fa82ecdf35e3
+Filename: ./pool/nugget_0.4.31-1_all.deb
+Size: 193914
+SHA256: 6bd86cfc1a06a3d415e4eebfcf6cf77b95b20ad4944f8ae0d3a47b8cb9ac7ea1
 X-Nugget-Changes:
- Choose unlimited vote changes, lock votes after submission, or set a limit per voter.
- Limited multiple-choice polls save all choices together as one vote.
+ Delete Discord polls and their saved ballots from the admin dashboard.
+ View private typed answers and give a voter one more change when their limit is used up.
 
