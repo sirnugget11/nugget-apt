@@ -1,17 +1,17 @@
 Package: nugget
-Version: 0.4.27-1
+Version: 0.4.28-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 683
+Installed-Size: 691
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.27-1_all.deb
-Size: 182856
-SHA256: e85228f39a2cabd4499330b8b59e83272cc012988e797147de75330bfb4d146e
+Filename: ./pool/nugget_0.4.28-1_all.deb
+Size: 185024
+SHA256: 5a1a0b527a0a17373b02e9efd0ddc5c30d2d44c0a5edb39b3fbb80c8c92bb5b1
 X-Nugget-Changes:
- Back up and install Paper updates from the web panel without starting Minecraft or its game service.
+ Add an optional typed Other button to Discord polls; only totals are shared publicly.
 
