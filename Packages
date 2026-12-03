@@ -1,18 +1,18 @@
 Package: nugget
-Version: 0.4.32-1
+Version: 0.4.33-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 744
+Installed-Size: 751
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.32-1_all.deb
-Size: 196306
-SHA256: 10f6e2a3648d778539f7c12bb9f922276b31ca666f936e69eaa670f9802735e9
+Filename: ./pool/nugget_0.4.33-1_all.deb
+Size: 200356
+SHA256: e8ab71c3ad3a4c90e51d800dab3393f959fc659cfe8bf74e8300663ba5e65b1b
 X-Nugget-Changes:
- Invalidate a Discord poll without deleting it and optionally announce the community decision on the original post.
- Recreate a poll from an editable draft of its settings without copying votes or posting automatically.
+ Add an optional Get ready lead-in and selectable Minecraft sounds for the in-game countdown.
+ Save countdown settings while Minecraft is stopped. Restart the Nugget game service to load the updated plugin.
 
