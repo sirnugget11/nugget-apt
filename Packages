@@ -1,18 +1,18 @@
 Package: nugget
-Version: 0.4.34-1
+Version: 0.4.35-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 783
+Installed-Size: 791
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.34-1_all.deb
-Size: 208054
-SHA256: 79121be7152b1727807d28c0e22c3fe3679d6ac2fc5ca10c01f2b55be85251dc
+Filename: ./pool/nugget_0.4.35-1_all.deb
+Size: 209878
+SHA256: 2663a0cc69c2f40db5a4a79bd59cc7db756700de68169ffedc0e94eb409f1b86
 X-Nugget-Changes:
- Post a starting-time Discord poll for the winning day of a starting-date vote.
- Set an earliest and latest time; Nugget offers whole-hour and half-hour slots and tracks the leading times.
+ Try starting-time polls in a live dashboard preview without recording votes.
+ Use the Raspberry Pi's time zone for time poll choices, deadlines, and Discord results.
 
