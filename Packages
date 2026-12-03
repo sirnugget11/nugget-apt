@@ -1,18 +1,18 @@
 Package: nugget
-Version: 0.4.36-1
+Version: 0.4.37-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 794
+Installed-Size: 801
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.36-1_all.deb
-Size: 210852
-SHA256: 91de542e03ecf1c0ef5d0244fc4e998c919d56e617cfa8dabac704eada3a3157
+Filename: ./pool/nugget_0.4.37-1_all.deb
+Size: 213016
+SHA256: 9ec4798c43d00cef4aaf36ffbcff4a91b06cee9ff6fe076ae999328292ae5d38
 X-Nugget-Changes:
- Create standalone Discord starting-time polls with an event title and date of your choice.
- See when each voter last changed their ballot in the private admin views for all poll types.
+ Release poll results by updating the original Discord message and posting a fresh announcement in the same channel.
+ Link the announcement back to the poll and keep private voter details out of both messages.
 
