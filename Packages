@@ -1,19 +1,18 @@
 Package: nugget
-Version: 0.4.44-1
+Version: 0.4.45-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 857
+Installed-Size: 875
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.44-1_all.deb
-Size: 232538
-SHA256: b2b821702519ba51469daea74be1c50aa702ff495e5b62d92049bb6b782bf948
+Filename: ./pool/nugget_0.4.45-1_all.deb
+Size: 240478
+SHA256: f74afbfc00042f3e3000016ba22e0b654006b5048d4466d152e2e864131af6d6
 X-Nugget-Changes:
- Back up Paper worlds from the panel while Minecraft and its game wrapper are stopped.
- Keep the dashboard refreshing during console commands and recover player and console updates from Paper’s own log.
- The panel improvements load without interrupting Minecraft. The game wrapper improvements load at its next restart.
+ Add a live Pi sidebar with CPU usage and temperature, memory, server drive space, uptime, and online players.
+ Show Minecraft uptime, world day, and in-game time. The world clock appears after the updated game service starts and loads Nugget Events.
 
