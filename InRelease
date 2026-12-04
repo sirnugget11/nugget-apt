@@ -3,16 +3,16 @@ Hash: SHA256
 
 Origin: Nugget Minecraft Host
 Label: Nugget APT
-Date: Thu, 03 Dec 2026 20:16:37 GMT
+Date: Fri, 04 Dec 2026 06:50:38 GMT
 Architectures: all arm64 amd64
 Description: Nugget Minecraft Host packages
 SHA256:
- 5fdfc352dba24fab3949f84b0afb75c754575809fc8df4e24baf6a648e61c12c              874 Packages
- f5e6b5e8616fe52210943aaae039e7e898e31549a434e33f0dc66af5dbb5ff97              578 Packages.gz
+ 0774b4810031d4618914aff1c23338e47c7910cd434195ba5e079adff59f1b12              782 Packages
+ 7f09c10833bcf2f0fb530d52faa5f4cd09bb5edf4b37abf2eeb9e4840e706ffa              534 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQRuTwBnnFgeudR/AMXx12+zQgn5mQUCaxHOJQAKCRDx12+zQgn5
-mciWAP4pm/Fc+NgCnIjBruR7FP7LCUNNBumtz+ZDpMnpGkEL8QEAv6ZmSy6INsrl
-qKeoVjgPrv/2iK56Ipk7QV5RB1fwzAI=
-=XQnX
+iHUEARYIAB0WIQRuTwBnnFgeudR/AMXx12+zQgn5mQUCaxJivgAKCRDx12+zQgn5
+mSTPAP0YPWPBtAr60fXVifYRpKZwlNdnZSH8Rs3mFaIBGCXF0AD9Eptg5umZK4fy
+WUxXcvVVMcUdij8xuUxW0J0RQAS3yAA=
+=LDp4
 -----END PGP SIGNATURE-----

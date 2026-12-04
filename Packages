@@ -1,19 +1,18 @@
 Package: nugget
-Version: 0.4.39-1
+Version: 0.4.40-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 823
+Installed-Size: 834
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.39-1_all.deb
-Size: 221076
-SHA256: be91a6adaedf7a11611cf1464e10b497a0faf0e08d5349fb77c13a4bc876cd19
+Filename: ./pool/nugget_0.4.40-1_all.deb
+Size: 223992
+SHA256: aeaf607bce95c09e54cdf043b8121b00d7cc956772cc64d9172b45c55efa39bf
 X-Nugget-Changes:
- Preview countdown sounds in your browser and view time-poll results as counts, percentages, pie or bar charts.
- Prime a silent Paper countdown on the first join, adjust the target live, and stop without unfreezing players.
- Restart the Nugget game service and Paper to load the new game events plugin.
+ Restore unfinished dashboard forms, poll options, and calendar notes after refreshing or reopening the browser.
+ Play the original Minecraft Java Edition sound assets for XP pickup, note block pling, and bell.
 
