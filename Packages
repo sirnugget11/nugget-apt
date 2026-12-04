@@ -1,19 +1,18 @@
 Package: nugget
-Version: 0.4.46-1
+Version: 0.4.47-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 891
+Installed-Size: 900
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.46-1_all.deb
-Size: 246500
-SHA256: 3deb29ecf489786a6e29e7d0ce16d9f6fe9fb2b6d39b79977dea997495f4d792
+Filename: ./pool/nugget_0.4.47-1_all.deb
+Size: 248626
+SHA256: 33677c20b76e0858d7c031d3d1267366664a6ce62ac79923980a7fc932b201ed
 X-Nugget-Changes:
- Players can use /moretime during the final five minutes before a scheduled Paper shutdown.
- Approve 5, 10, 15 or 30 minutes, or decline, from the Minecraft dashboard. Only the current session changes.
- The command activates the next time the updated Nugget game service starts and loads Nugget Events.
+ Remove or restore Paper plugins from the Files tab while Minecraft is stopped.
+ Removing a plugin saves its JAR without deleting its settings. Restoring never overwrites a plugin.
 
