@@ -1,18 +1,19 @@
 Package: nugget
-Version: 0.4.41-1
+Version: 0.4.42-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 837
+Installed-Size: 844
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.41-1_all.deb
-Size: 225496
-SHA256: aaa8e55e6c6363b751180c4193d99fe7d7994c3a1e96c30e22c4257dde7d66be
+Filename: ./pool/nugget_0.4.42-1_all.deb
+Size: 228924
+SHA256: c30c1047eda5527da91defd3de11668169e4696d10d64877e89ab02e2d705fff
 X-Nugget-Changes:
- Choose and preview a separate GO! sound for regular countdowns: level-up, firework, beacon, challenge, village bell, or a tick sound.
- First-join countdowns stay silent. Restart the Nugget game service and Paper to load the new plugin.
+ Let frozen players settle to the ground without walking or jumping, avoiding false flying kicks.
+ Unfreeze or re-freeze individual players without changing the global countdown.
+ Install without stopping Minecraft. The fix loads the next time you stop and start the Nugget game service.
 
