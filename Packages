@@ -1,18 +1,18 @@
 Package: nugget
-Version: 0.4.47-1
+Version: 0.4.48-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 900
+Installed-Size: 908
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.47-1_all.deb
-Size: 248626
-SHA256: 33677c20b76e0858d7c031d3d1267366664a6ce62ac79923980a7fc932b201ed
+Filename: ./pool/nugget_0.4.48-1_all.deb
+Size: 250716
+SHA256: 82e1a7ba3a05080254568cb22770ba46b4d9c817de47a3953cf193a23dabaa71
 X-Nugget-Changes:
- Remove or restore Paper plugins from the Files tab while Minecraft is stopped.
- Removing a plugin saves its JAR without deleting its settings. Restoring never overwrites a plugin.
+ Show whether /moretime is available in the running Minecraft session and explain the manual override for older plugins.
+ Apply a pending game-service update between scheduled sessions, without starting or stopping Minecraft.
 
