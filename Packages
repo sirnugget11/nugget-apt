@@ -1,18 +1,18 @@
 Package: nugget
-Version: 0.4.48-1
+Version: 0.4.49-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 908
+Installed-Size: 922
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.48-1_all.deb
-Size: 250716
-SHA256: 82e1a7ba3a05080254568cb22770ba46b4d9c817de47a3953cf193a23dabaa71
+Filename: ./pool/nugget_0.4.49-1_all.deb
+Size: 254502
+SHA256: d0fed494d3b88403a85aed7c0e0b5f311b242d9a6194eacb59eff04a849bd56f
 X-Nugget-Changes:
- Show whether /moretime is available in the running Minecraft session and explain the manual override for older plugins.
- Apply a pending game-service update between scheduled sessions, without starting or stopping Minecraft.
+ Optionally update a DuckDNS hostname from Nugget every five minutes, even while Minecraft is stopped.
+ Run an immediate update or disconnect from the DuckDNS card. The account token stays on the Pi.
 
