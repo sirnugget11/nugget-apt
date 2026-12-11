@@ -1,18 +1,18 @@
 Package: nugget
-Version: 0.4.55-1
+Version: 0.4.56-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 1010
+Installed-Size: 1011
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.55-1_all.deb
-Size: 278556
-SHA256: b1bf495cf496c3cfd819b0184b1eb6325ac08588f1d211e758ec47e7c0eff93f
+Filename: ./pool/nugget_0.4.56-1_all.deb
+Size: 278882
+SHA256: 29298b435ca29b2a91b7433e8122eb9bb86a1adf1909be7ea25ab094419673ad
 X-Nugget-Changes:
- Convert MP4 clips to looping 256 × 256 GIFs in the browser without uploading the video.
- Choose 60 FPS sampling for downloads or a map-friendly 10 FPS export. No Minecraft restart required.
+ Export and upload smoother 128 × 128 GIFs at 20 FPS for a single Minecraft map, up to 120 frames.
+ Keeps the 768 KiB upload limit and the existing limits for larger GIFs. No Minecraft restart required.
 

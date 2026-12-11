@@ -1,8 +1,8 @@
 Origin: Nugget Minecraft Host
 Label: Nugget APT
-Date: Fri, 11 Dec 2026 11:03:36 GMT
+Date: Fri, 11 Dec 2026 13:02:16 GMT
 Architectures: all arm64 amd64
 Description: Nugget Minecraft Host packages
 SHA256:
- 798ad17e5a4f624f3244e9687d501fa46b2bd41511b8e7c5a526e1eac2d0fb25              764 Packages
- 2ee0d614ab9910d13c850c59bfd1c10715f31a8e567704c110e94bf4626d5a45              531 Packages.gz
+ b529726f1607238d2478199062642069d0f50ed98bd7c11dbe70fc03792b61fa              776 Packages
+ 4259f1d6ded6b1fa87807fd14d415cf43f4ca14c5fe0344e03804b35251c89bf              532 Packages.gz
