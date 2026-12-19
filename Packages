@@ -1,18 +1,18 @@
 Package: nugget
-Version: 0.4.56-1
+Version: 0.4.57-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 1011
+Installed-Size: 1061
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.56-1_all.deb
-Size: 278882
-SHA256: 29298b435ca29b2a91b7433e8122eb9bb86a1adf1909be7ea25ab094419673ad
+Filename: ./pool/nugget_0.4.57-1_all.deb
+Size: 295464
+SHA256: e4162913c1f6f9c09004e6d97fae7e29034deff3607d68761a7db5ec4bcc58cc
 X-Nugget-Changes:
- Export and upload smoother 128 × 128 GIFs at 20 FPS for a single Minecraft map, up to 120 frames.
- Keeps the 768 KiB upload limit and the existing limits for larger GIFs. No Minecraft restart required.
+ Audit saved Nether chests against a backup, optionally estimate loot in a disposable Paper world, and review individual matching stacks.
+ Reset Nether terrain separately with offline locks, a verified safety backup and recoverable originals. Use World → Nether reset & loot audit.
 
