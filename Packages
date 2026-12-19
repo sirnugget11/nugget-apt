@@ -1,18 +1,18 @@
 Package: nugget
-Version: 0.4.58-1
+Version: 0.4.59-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 1061
+Installed-Size: 1067
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.58-1_all.deb
-Size: 295574
-SHA256: efbb390d041462fbaaa0f0c9845bedda206ab28d3bb9a1fb671e6db4ff242670
+Filename: ./pool/nugget_0.4.59-1_all.deb
+Size: 297620
+SHA256: 897c91629cdb3d91a2619b2a6334b63ed2b636307d19f7d6193de317936f16aa
 X-Nugget-Changes:
- Estimate fortress and bastion loot from the current world seed without an old backup. Choose Current world only in World → Nether reset & loot audit.
- Only compare chests at known locations. Removal and reset still require a verified safety backup.
+ Replay all saved Nether chunks, roll generated chest loot and show estimated fortress and bastion locations, including potentially destroyed chests.
+ Filter Nether-related items without chest matches. Replay now shows progress and stops if disk space gets low.
 
