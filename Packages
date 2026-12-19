@@ -1,5 +1,5 @@
 Package: nugget
-Version: 0.4.57-1
+Version: 0.4.58-1
 Architecture: all
 Section: games
 Priority: optional
@@ -9,10 +9,10 @@ Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
 Installed-Size: 1061
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.57-1_all.deb
-Size: 295464
-SHA256: e4162913c1f6f9c09004e6d97fae7e29034deff3607d68761a7db5ec4bcc58cc
+Filename: ./pool/nugget_0.4.58-1_all.deb
+Size: 295574
+SHA256: efbb390d041462fbaaa0f0c9845bedda206ab28d3bb9a1fb671e6db4ff242670
 X-Nugget-Changes:
- Audit saved Nether chests against a backup, optionally estimate loot in a disposable Paper world, and review individual matching stacks.
- Reset Nether terrain separately with offline locks, a verified safety backup and recoverable originals. Use World → Nether reset & loot audit.
+ Estimate fortress and bastion loot from the current world seed without an old backup. Choose Current world only in World → Nether reset & loot audit.
+ Only compare chests at known locations. Removal and reset still require a verified safety backup.
 
