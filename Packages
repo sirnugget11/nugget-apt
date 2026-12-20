@@ -1,18 +1,18 @@
 Package: nugget
-Version: 0.4.61-1
+Version: 0.4.62-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 1093
+Installed-Size: 1098
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.61-1_all.deb
-Size: 304146
-SHA256: 8bd0eb2c3b1f7daabf347e84392f565ff2c1cf49297d253754535c9e5627fa23
+Filename: ./pool/nugget_0.4.62-1_all.deb
+Size: 305698
+SHA256: 56afe4591382256e03be46e5ee60f8bd0da23362b86fa7790a0e5729589173f7
 X-Nugget-Changes:
- World → Restore backup now shows live progress for extraction, safety backup creation and verification, even after refreshing.
- Nugget checks the active world after the swap and saves the last rollback outcome, timestamp and safety ZIP.
+ World → Nether reset & loot audit: keep the Nether seed, generate a random one or enter your own on supported Paper worlds.
+ Only the Nether is regenerated. Loot replay now uses its dimension seed. The Overworld and End keep their seeds.
 
