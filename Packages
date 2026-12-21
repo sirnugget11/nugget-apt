@@ -1,5 +1,5 @@
 Package: nugget
-Version: 0.4.63-1
+Version: 0.4.64-1
 Architecture: all
 Section: games
 Priority: optional
@@ -9,10 +9,9 @@ Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
 Installed-Size: 1120
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.63-1_all.deb
-Size: 310210
-SHA256: 2462ec87ad059b19b75e7d9d1996f04b8b1a6519c491e90b2ff2e99ef15d2d31
+Filename: ./pool/nugget_0.4.64-1_all.deb
+Size: 310208
+SHA256: bfbb6f2587b5e2a93875d81b6c50be24576d903dabba6b26bb64550b9c4fc7d1
 X-Nugget-Changes:
- World → Nether advancements: review players and clear selected Nether progress after a verified backup.
- Discord → Nether trip poll: choose a day, a half-hour window and anonymous or public voting with illustrated ballots and results.
+ Fix Find players with progress incorrectly asking for a fresh loot audit. Nether advancements can now be scanned independently.
 
