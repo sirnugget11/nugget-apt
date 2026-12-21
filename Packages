@@ -1,17 +1,17 @@
 Package: nugget
-Version: 0.4.64-1
+Version: 0.4.65-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 1120
+Installed-Size: 1127
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.64-1_all.deb
-Size: 310208
-SHA256: bfbb6f2587b5e2a93875d81b6c50be24576d903dabba6b26bb64550b9c4fc7d1
+Filename: ./pool/nugget_0.4.65-1_all.deb
+Size: 311670
+SHA256: 48878dbfb06e13d8eb1164cfed034b33696bffdf7e086e156b5569599c40d666
 X-Nugget-Changes:
- Fix Find players with progress incorrectly asking for a fresh loot audit. Nether advancements can now be scanned independently.
+ Nether resets now show live safety backup and verification progress across refreshes. See the verified reset outcome, timestamp, seed and recovery details in World.
 
