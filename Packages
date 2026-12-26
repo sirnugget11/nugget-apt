@@ -1,17 +1,17 @@
 Package: nugget
-Version: 0.4.68-1
+Version: 0.4.69-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 1140
+Installed-Size: 1142
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.68-1_all.deb
-Size: 314930
-SHA256: 0aed2f750db3f837c9739603f23c65edec836111f117e9a656982f10dfe3ddb7
+Filename: ./pool/nugget_0.4.69-1_all.deb
+Size: 315368
+SHA256: 6073a31185ced7c49ecabb4e9e181e78d5e918321d8aa566ff26fa304f0a13c7
 X-Nugget-Changes:
- Refresh an open Nether trip poll in place, keeping its votes, deadline and Discord link. Older public polls gain live voter images; older anonymous polls gain totals only.
+ Nether trip polls update the main Discord image as votes change. Live public polls show coloured voter names and shared picks; anonymous polls show totals only.
 
