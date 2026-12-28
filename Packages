@@ -1,17 +1,17 @@
 Package: nugget
-Version: 0.4.71-1
+Version: 0.4.72-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 1148
+Installed-Size: 1150
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.71-1_all.deb
-Size: 317404
-SHA256: 6740c7cf2afaecc67f5ffddac485af7b74c7894e8c1f76acf68dfbfb4ca2280d
+Filename: ./pool/nugget_0.4.72-1_all.deb
+Size: 317976
+SHA256: 3c66f3e5af975dcdb4829fddd1549edce58f9048a411ff2182e61137e1ad5909
 X-Nugget-Changes:
- Files → Plugins: install Geyser updates even when the snapshot lacks a build number. Unmatched copies have a separate official replacement option. The previous JAR is kept under Disabled plugins.
+ Plugin updates keep one automatic rollback per plugin. Older automatic copies are removed after successful installation. Manually disabled and legacy JARs stay untouched.
 
