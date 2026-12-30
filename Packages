@@ -1,17 +1,17 @@
 Package: nugget
-Version: 0.4.74-1
+Version: 0.4.75-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 1150
+Installed-Size: 1163
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.74-1_all.deb
-Size: 317958
-SHA256: 29085b9dc7e02d48e911a615024807ec5f5563230d49c13fd50749c54ad9a276
+Filename: ./pool/nugget_0.4.75-1_all.deb
+Size: 321928
+SHA256: f3b4c2487a53e80c984ba61747e75a532bb3cb04fb64e2dcdd3a7d9f98d8dd35
 X-Nugget-Changes:
- The World tab refreshes silently without flashing a loading message or shifting the panels. Errors and save confirmations still appear.
+ Minecraft → Connection & forwarding: opt in to daily DuckDNS, PI-HARDEN rule and external Java and Bedrock checks. Read-only; no firewall changes.
 
