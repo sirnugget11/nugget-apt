@@ -1,5 +1,5 @@
 Package: nugget
-Version: 0.4.73-1
+Version: 0.4.74-1
 Architecture: all
 Section: games
 Priority: optional
@@ -9,9 +9,9 @@ Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
 Installed-Size: 1150
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.73-1_all.deb
-Size: 317966
-SHA256: 673bb922b4933e98f322456ff5f35ddb9a6dee0fae4977c03ac8a8a172409894
+Filename: ./pool/nugget_0.4.74-1_all.deb
+Size: 317958
+SHA256: 29085b9dc7e02d48e911a615024807ec5f5563230d49c13fd50749c54ad9a276
 X-Nugget-Changes:
- Public Nether date and time polls now confirm just the saved selections. Voting visibility is unchanged.
+ The World tab refreshes silently without flashing a loading message or shifting the panels. Errors and save confirmations still appear.
 
