@@ -1,17 +1,17 @@
 Package: nugget
-Version: 0.4.78-1
+Version: 0.4.79-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 1191
+Installed-Size: 1194
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.78-1_all.deb
-Size: 338194
-SHA256: 9314ad17e9558fa275405e6edb0bb9f875d6739f19cfea9b4339775ca341545a
+Filename: ./pool/nugget_0.4.79-1_all.deb
+Size: 339274
+SHA256: 153cc7802c30e2d0099b0a2f8e9812f0442e1e2ff905e7afb4db110768a70fdc
 X-Nugget-Changes:
- Rename the Java and Bedrock item-frame packs to CC Resources. Stop Minecraft and save Java delivery again to refresh existing packs.
+ Files → Photo maps: pause and resume frame audio for everyone without stopping the GIF. Remembers the setting across restarts. Restart Minecraft once for NuggetEvents 1.5.3.
 
