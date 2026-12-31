@@ -1,17 +1,17 @@
 Package: nugget
-Version: 0.4.81-1
+Version: 0.4.82-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 1204
+Installed-Size: 1215
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.81-1_all.deb
-Size: 342014
-SHA256: 2ce37c732b9bf7c4e24e2def88b5560e45e7b595816c107632df670d9b84db88
+Filename: ./pool/nugget_0.4.82-1_all.deb
+Size: 347014
+SHA256: f853c2182eb665996fee22d6479c124d74688e4cfe5ab2231c43f207ab704bed
 X-Nugget-Changes:
- World → Allowlist: search known players, select multiple names, and add new Java or Bedrock players before their first join. Stop Minecraft before saving.
+ World → Join attempts: see names, times, frequency and outcomes. Optionally show a generic connection error for allowlist denials. Restart Paper once for NuggetEvents 1.5.5.
 
