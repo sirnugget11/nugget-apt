@@ -1,17 +1,17 @@
 Package: nugget
-Version: 0.4.82-1
+Version: 0.4.83-1
 Architecture: all
 Section: games
 Priority: optional
 Maintainer: Nugget Minecraft Host
 Depends: python3 (>= 3.11), python3-yaml, ca-certificates, gpgv | sqv (>= 1.3.0), systemd
 Recommends: python3-discord, python3-pil, fonts-dejavu-core, sudo
-Installed-Size: 1215
+Installed-Size: 1227
 Description: Nugget Minecraft Host web control panel
  Manage Paper cross-play servers on a headless Raspberry Pi or Debian host.
-Filename: ./pool/nugget_0.4.82-1_all.deb
-Size: 347014
-SHA256: f853c2182eb665996fee22d6479c124d74688e4cfe5ab2231c43f207ab704bed
+Filename: ./pool/nugget_0.4.83-1_all.deb
+Size: 358542
+SHA256: 31627afeba00999e38894a2960b0e1e46ee8b323cde7b774e45eed741eda5eee
 X-Nugget-Changes:
- World → Join attempts: see names, times, frequency and outcomes. Optionally show a generic connection error for allowlist denials. Restart Paper once for NuggetEvents 1.5.5.
+ NuggetEvents 1.5.6 protects ChessCraft player-head pieces, repairs missing heads in active games and registers chess skins with Geyser. Restart Paper to load.
 
